@@ -1,0 +1,245 @@
+{
+  "projectType": "api-service",
+  "projectName": "Trieve",
+  "projectDescription": "An all-in-one API for building search, recommendations, and RAG experiences on your data.",
+  "theme": "palm",
+  "primaryColor": "#a33eb5",
+  "lightColor": "#a33eb5",
+  "darkColor": "#a33eb5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "trieve-primitives",
+              "screenshots"
+            ]
+          },
+          {
+            "group": "Self Hosting",
+            "pages": [
+              "self-hosting/docker-compose",
+              "self-hosting/aws",
+              "self-hosting/gcp",
+              "self-hosting/azure"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-chunk",
+              "guides/uploading-files",
+              "guides/uploading-csv-and-jsonl-files",
+              "guides/searching-with-trieve",
+              "guides/recommending-with-trieve",
+              "guides/rag-with-trieve",
+              "guides/analytics-quickstart",
+              "guides/multi-tenancy",
+              "guides/group-with-trieve",
+              "guides/using-exposed-api-keys",
+              "guides/voice-search-setup",
+              "guides/image-search-setup",
+              "guides/dataset-crawls"
+            ]
+          },
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/job-board",
+              "examples/ecommerce"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": [
+              "api-reference/auth/login",
+              "api-reference/auth/get-me",
+              "api-reference/auth/logout"
+            ]
+          },
+          {
+            "group": "Chunk",
+            "pages": [
+              "api-reference/chunk/create-or-upsert-chunk-or-chunks",
+              "api-reference/chunk/search",
+              "api-reference/chunk/autocomplete",
+              "api-reference/chunk/get-recommended-chunks",
+              "api-reference/chunk/scroll-chunks",
+              "api-reference/chunk/count-chunks-above-threshold",
+              "api-reference/chunk/generate-suggested-queries",
+              "api-reference/chunk/rag-on-specified-chunks",
+              "api-reference/chunk/update-chunk",
+              "api-reference/chunk/update-chunk-by-tracking-id",
+              "api-reference/chunk/get-chunk-by-id",
+              "api-reference/chunk/get-chunk-by-tracking-id",
+              "api-reference/chunk/get-chunks-by-tracking-ids",
+              "api-reference/chunk/get-chunks-by-ids",
+              "api-reference/chunk/delete-chunk",
+              "api-reference/chunk/delete-chunk-by-tracking-id",
+              "api-reference/chunk/bulk-delete-chunk"
+            ]
+          },
+          {
+            "group": "Chunk Group",
+            "pages": [
+              "api-reference/chunk-group/create-or-upsert-group-or-groups",
+              "api-reference/chunk-group/search-over-groups",
+              "api-reference/chunk-group/search-within-group",
+              "api-reference/chunk-group/get-recommended-groups",
+              "api-reference/chunk-group/add-chunk-to-group",
+              "api-reference/chunk-group/get-groups-for-chunks",
+              "api-reference/chunk-group/get-chunks-in-group",
+              "api-reference/chunk-group/get-group",
+              "api-reference/chunk-group/update-group",
+              "api-reference/chunk-group/delete-group"
+            ]
+          },
+          {
+            "group": "Dataset",
+            "pages": [
+              "api-reference/dataset/create-dataset",
+              "api-reference/dataset/get-dataset-by-id",
+              "api-reference/dataset/get-datasets-from-organization",
+              "api-reference/dataset/update-dataset-by-id-or-tracking-id",
+              "api-reference/dataset/clear-dataset",
+              "api-reference/dataset/delete-dataset"
+            ]
+          },
+          {
+            "group": "File",
+            "pages": [
+              "api-reference/file/upload-file",
+              "api-reference/file/get-files-for-dataset",
+              "api-reference/file/get-file",
+              "api-reference/file/delete-file"
+            ]
+          },
+          {
+            "group": "Analytics",
+            "pages": [
+              "api-reference/analytics/get-analytics",
+              "api-reference/analytics/get-search-analytics",
+              "api-reference/analytics/get-rag-analytics",
+              "api-reference/analytics/get-recommendation-analytics",
+              "api-reference/analytics/get-ctr-analytics",
+              "api-reference/analytics/send-user-event-data"
+            ]
+          },
+          {
+            "group": "Organization",
+            "pages": [
+              "api-reference/organization/create-organization",
+              "api-reference/organization/get-organization",
+              "api-reference/organization/update-organization",
+              "api-reference/organization/delete-organization"
+            ]
+          },
+          {
+            "group": "Topic & Message",
+            "pages": [
+              "api-reference/topic/create-topic",
+              "api-reference/topic/get-all-topics-for-owner-id",
+              "api-reference/message/create-message",
+              "api-reference/message/get-all-messages-for-a-given-topic"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Vector Inference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "vector-inference/introduction",
+              "vector-inference/architecture",
+              "vector-inference/pricing"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "vector-inference/dense",
+              "vector-inference/splade",
+              "vector-inference/rerank",
+              "vector-inference/openai"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "vector-inference/aws-installation",
+              "vector-inference/troubleshooting",
+              "vector-inference/upgrading"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "vector-inference/embed",
+              "vector-inference/embed_all",
+              "vector-inference/embed_sparse",
+              "vector-inference/reranker",
+              "vector-inference/health_check"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SiteSearch AI",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "site-search/introduction"
+            ]
+          },
+          {
+            "group": "Use Cases",
+            "pages": [
+              "site-search/ecommerce",
+              "site-search/content-sites",
+              "site-search/youtube-channels"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Full-text and vector search with hybrid ranking",
+    "Semantic recommendations and similarity matching",
+    "RAG (Retrieval Augmented Generation) for AI-powered responses",
+    "Analytics and user event tracking",
+    "File upload and processing with automatic chunking",
+    "Multi-tenancy with datasets and organizations",
+    "Self-hostable with Docker, AWS, GCP, and Azure support",
+    "Vector inference API with embedding and reranking"
+  ],
+  "publicApiSurface": [
+    "POST /api/chunk/search - Search for chunks using full-text and vector search",
+    "POST /api/chunk - Create or upsert chunks",
+    "POST /api/chunk/recommend - Get chunk recommendations",
+    "POST /api/chunk/generate - RAG-powered response generation",
+    "POST /api/chunk/autocomplete - Autocomplete suggestions",
+    "POST /api/chunk_group - Create and manage chunk groups",
+    "POST /api/chunk_group/search - Search within groups",
+    "POST /api/dataset - Create and manage datasets",
+    "POST /api/file - Upload and process files",
+    "GET /api/analytics - Retrieve analytics data",
+    "POST /api/analytics/search - Get search analytics",
+    "POST /api/topic - Create conversation topics",
+    "POST /api/message - Create messages in topics",
+    "POST /api/organization - Manage organizations"
+  ]
+}
